@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5pVzl/1XmgqipSBZ7dQvxsuubTc00AwXJNEwgzNhLjU='; style-src 'sha256-a9iESgCfcTAMoUZeGOs1N291CEwkzBNEugMv1vBxDLc='; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#141B38">
+<link rel="icon" href="invitation/medaillon.svg" type="image/svg+xml">
+<title>Votre invitation · Couples Break</title>
+<style>@font-face{font-family:Cormorant;font-weight:300;font-display:swap;src:url(invitation/cormorant-300.woff) format("woff")}
+@font-face{font-family:Cormorant;font-weight:300;font-style:italic;font-display:swap;src:url(invitation/cormorant-300-italique.woff) format("woff")}
+@font-face{font-family:Cormorant;font-weight:500;font-display:swap;src:url(invitation/cormorant-500.woff) format("woff")}
+@font-face{font-family:Jost;font-weight:400;font-display:swap;src:url(invitation/jost-400.woff) format("woff")}
+@font-face{font-family:Jost;font-weight:500;font-display:swap;src:url(invitation/jost-500.woff) format("woff")}
+:root{--ink:#0A1020;--raised:#111B2E;--line:#2C3C55;--cream:#FFF8EE;--dim:#D9CFC2;--faint:#A69C92;--or:#F0C078;--soleil:#F6B25E;--corail:#E98A62}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:Jost,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+.page{max-width:460px;margin:0 auto}
+.ciel{position:relative;min-height:690px;overflow:hidden;background:linear-gradient(180deg,#141B38 0%,#3B2B55 30%,#8C4A5C 54%,#DE7F57 72%,#F7B768 86%,#FFE2A6 100%)}
+.halo{position:absolute;left:50%;bottom:-150px;width:560px;height:560px;margin-left:-280px;border-radius:50%;background:radial-gradient(circle,rgba(255,236,190,.95) 0%,rgba(255,205,130,.55) 26%,rgba(255,170,100,.18) 52%,transparent 70%)}
+.disque{position:absolute;left:50%;bottom:-74px;width:168px;height:168px;margin-left:-84px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#FFFBEA,#FFE3A0 60%,#FFC873)}
+.mer{position:absolute;left:0;right:0;bottom:0;height:34px;background:linear-gradient(180deg,rgba(10,16,32,0),var(--ink))}
+.haut{position:relative;z-index:2;padding:26px 22px 250px;text-align:center}
+.logo{width:204px;height:204px;display:block;margin:0 auto;filter:brightness(1.22) saturate(.9) drop-shadow(0 4px 18px rgba(10,16,32,.45))}
+.sur{margin:14px 0 0;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:#FFE2B0}
+h1{font-family:Cormorant,Georgia,serif;font-weight:300;font-size:50px;line-height:1.02;margin:10px 0 0;letter-spacing:-.01em;text-shadow:0 2px 22px rgba(20,27,56,.45);overflow-wrap:anywhere}
+h1 em{font-style:italic}
+.place{font-family:Cormorant,Georgia,serif;font-weight:300;font-style:italic;font-size:25px;color:#FFF3DD;margin:8px 0 0;text-shadow:0 2px 18px rgba(20,27,56,.5)}
+.alliances{margin:14px 0 0}
+.corps{padding:6px 22px 44px}
+.accroche{font-family:Cormorant,Georgia,serif;font-weight:300;font-size:31px;line-height:1.14;text-align:center;margin:26px 8px 0}
+.accroche em{font-style:italic;color:var(--or)}
+.rdv{display:flex;justify-content:center;gap:9px;margin:20px 0 0;flex-wrap:wrap}
+.puce{border:1px solid rgba(240,192,120,.4);border-radius:999px;padding:6px 14px;font-size:13.5px;color:#FBE7C6;background:rgba(240,192,120,.07)}
+.mot{margin:28px 0 0;padding:22px;border-radius:24px;background:linear-gradient(160deg,rgba(246,178,94,.16),rgba(233,138,98,.08) 55%,rgba(17,27,46,.7));border:1px solid rgba(240,192,120,.28)}
+.mot p{margin:0 0 12px;color:var(--dim)}
+.mot .signe{font-family:Cormorant,Georgia,serif;font-style:italic;font-weight:300;font-size:22px;color:var(--cream);margin:14px 0 0}
+h2{font-family:Cormorant,Georgia,serif;font-weight:500;font-size:26px;margin:40px 0 4px}
+.aide{color:var(--faint);font-size:14.5px;margin:0 0 14px}
+.jauge{height:6px;border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden;margin:6px 0 4px}
+.jauge i{display:block;height:100%;width:14%;border-radius:99px;background:linear-gradient(90deg,var(--corail),var(--soleil),#FFE2A6)}
+.compte{display:flex;justify-content:space-between;gap:12px;color:var(--faint);font-size:13px;margin-bottom:8px}
+.compte b{color:var(--or);font-weight:500}
+.chemin{position:relative;margin:6px 0 0;padding:0;list-style:none}
+.chemin:before{content:"";position:absolute;left:19px;top:22px;bottom:22px;width:1px;background:linear-gradient(180deg,var(--soleil),rgba(44,60,85,.9) 30%)}
+.e{position:relative;display:flex;gap:16px;padding:13px 0}
+.rond{flex:none;width:39px;height:39px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--raised);border:1px solid var(--line);color:var(--faint);z-index:1}
+.rond span{display:none}
+.e.verrou .rond .i-cadenas,.e.fait .rond .i-coche,.e.ouvre .rond .i-soleil,.e.jour .rond .i-soleil{display:flex}
+.e.fait .rond{background:linear-gradient(180deg,#FFE2A6,#F2AE5C);border-color:transparent;color:#3A2408}
+.e.ouvre .rond{border-color:var(--soleil);color:var(--soleil);box-shadow:0 0 0 5px rgba(246,178,94,.13)}
+.e.jour .rond{border-color:var(--corail);color:var(--corail)}
+.e h3{margin:0;font-weight:500;font-size:16.5px}
+.e.verrou h3{color:#B9B0A6}
+.e p{margin:2px 0 0;color:var(--faint);font-size:14px}
+.e .dedans{flex:1;min-width:0}
+.quand{display:inline-block;margin-top:6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;border:1px solid var(--line);color:var(--faint)}
+.e.fait .quand,.e.ouvre .quand{border-color:rgba(240,192,120,.5);color:var(--or)}
+.boutons{display:flex;gap:9px;margin-top:10px;flex-wrap:wrap}
+.b{display:inline-block;border:1px solid var(--line);border-radius:14px;padding:10px 15px;font-size:14.5px;font-weight:500;background:var(--raised);min-height:44px}
+.or{display:block;text-align:center;margin-top:12px;border-radius:18px;padding:16px 18px;font-weight:500;font-size:17px;color:#3A2408;background:linear-gradient(180deg,#FFE2A6,#F2AE5C);box-shadow:0 12px 34px rgba(246,178,94,.3)}
+.rebours{margin-top:26px;border-radius:24px;padding:20px 18px;text-align:center;background:linear-gradient(160deg,rgba(246,178,94,.2),rgba(233,138,98,.1));border:1px solid rgba(240,192,120,.35)}
+.rebours .n{font-family:Cormorant,Georgia,serif;font-weight:300;font-size:60px;line-height:1;color:#FFE2A6}
+.rebours .t{color:var(--dim);font-size:15px;margin-top:4px}
+.attend{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.carte{border:1px solid var(--line);border-radius:18px;padding:14px 15px;background:rgba(17,27,46,.75)}
+.carte b{display:block;font-weight:500;font-size:15px}
+.carte span{color:var(--faint);font-size:13.5px}
+.notif{margin-top:14px;border:1px solid rgba(240,192,120,.4);border-radius:18px;padding:14px 16px;color:var(--dim);font-size:14.5px;background:rgba(240,192,120,.07)}
+.notif b{color:var(--or);font-weight:500}
+.pied{margin-top:34px;padding-top:20px;border-top:1px solid rgba(44,60,85,.7);color:var(--faint);font-size:13.5px}
+.pied b{color:var(--dim);font-weight:500}
+@media (prefers-reduced-motion:no-preference){.disque{animation:lever 2.4s ease-out both}@keyframes lever{from{transform:translateY(46px);opacity:.6}to{transform:none;opacity:1}}}</style>
+</head>
+<body class="etat-attente">
+<div class="page">
+<header class="ciel"><div class="halo"></div><div class="disque"></div><div class="mer"></div>
+<div class="haut"><img class="logo" src="invitation/medaillon.svg" width="204" height="204" alt="Couples Break — Des moments qui rapprochent">
+<p class="sur" id="sur">Votre place est réservée</p>
+<h1 id="prenoms">Bienvenue,</h1>
+<p class="place" id="place">votre escapade vous attend.</p>
+<div class="alliances"><svg viewBox="0 8 120 64" width="118" height="63" fill="none" role="img" aria-label="Deux alliances"><defs><linearGradient id="o1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6DC"/><stop offset=".5" stop-color="#F6CF8A"/><stop offset="1" stop-color="#D99A4E"/></linearGradient><linearGradient id="o2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEFC9"/><stop offset=".55" stop-color="#F2B866"/><stop offset="1" stop-color="#C98443"/></linearGradient></defs><circle cx="44" cy="40" r="24" stroke="url(#o1)" stroke-width="5.5"/><circle cx="76" cy="40" r="24" stroke="url(#o2)" stroke-width="5.5"/></svg></div></div></header>
+<main class="corps">
+<p class="accroche">Trois jours pour <em>couper</em>.<br>Rien que <em>vous deux</em>.</p>
+<div class="rdv"><span class="puce">4<sup>e</sup> édition</span><span class="puce">7 – 9 mai 2027</span><span class="puce">T’Aim Hôtel</span></div>
+<div class="mot" id="mot-attente"><p>Vous avez fait le premier pas : vous offrir du temps à deux. Nous nous occupons du reste.</p><p>Posez le quotidien, gardez seulement l’envie. Le 14 février, nous vous ouvrons les portes de l’application : tout s’y préparera, à votre rythme.</p><p class="signe">Le Staff Couples Break</p></div>
+<div class="mot" id="mot-invitation" hidden><p>Joyeuse Saint-Valentin. Voici le premier cadeau : votre application, déjà à votre nom.</p><p>Deux minutes pour entrer, puis laissez-vous guider. Tout ce qui prépare votre break s’y trouve.</p><p class="signe">Le Staff Couples Break</p></div>
+<div class="rebours" id="rebours"><div class="n" id="rebours-n">·</div><div class="t"><span id="rebours-mot">jours</span> avant l’ouverture de l’application,<br>le dimanche 14 février, jour de la Saint-Valentin</div></div>
+<div class="rebours" id="deja-ouverte" hidden><div class="t">L’application est ouverte.<br>Votre invitation personnelle vous attend dans notre e-mail.</div></div>
+<h2>Votre chemin jusqu’au 7 mai</h2>
+<p class="aide">Chaque étape s’ouvre à sa date. Rien à faire avant.</p>
+<div class="compte"><span><b id="faites">1 étape</b> sur 7</span><span id="prochaine">Prochaine : 14 février</span></div>
+<div class="jauge"><i id="jauge"></i></div>
+<ol class="chemin"><li class="e verrou" id="etape-place"><div class="rond"><span class="i-cadenas"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="i-coche"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="i-soleil"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg></span></div><div class="dedans"><h3 id="titre-place">Votre place est réservée</h3><p id="texte-place">Votre acompte est enregistré. Bienvenue.</p><span class="quand">Fait</span></div></li><li class="e verrou" id="etape-application"><div class="rond"><span class="i-cadenas"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="i-coche"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="i-soleil"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg></span></div><div class="dedans"><h3 id="titre-application">L’application s’ouvre</h3><p id="texte-application">Vous recevrez votre invitation personnelle, à ouvrir ici même.</p><span class="quand">14 février</span><div id="entrer-bloc" hidden><p>Le lien d’installation se trouve dans notre e-mail, juste sous celui-ci.</p><a class="or" id="entrer" href="#">Entrer dans Couples Break</a></div></div></li><li class="e verrou" id="etape-connaissance"><div class="rond"><span class="i-cadenas"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="i-coche"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="i-soleil"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg></span></div><div class="dedans"><h3 id="titre-connaissance">Faisons connaissance</h3><p id="texte-connaissance">Vos prénoms, vos dates à fêter, vos envies pour le séjour.</p><span class="quand">Dès le 14 février</span></div></li><li class="e verrou" id="etape-temps-forts"><div class="rond"><span class="i-cadenas"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="i-coche"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="i-soleil"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg></span></div><div class="dedans"><h3 id="titre-temps-forts">Les temps forts se dévoilent</h3><p id="texte-temps-forts">Un avant-goût de votre week-end : ses grands moments, sous réserve de modifications.</p><span class="quand">À partir du 14 mars</span></div></li><li class="e verrou" id="etape-voyage"><div class="rond"><span class="i-cadenas"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="i-coche"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="i-soleil"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg></span></div><div class="dedans"><h3 id="titre-voyage">Votre voyage</h3><p id="texte-voyage">Votre heure d’arrivée, votre venue, la navette.</p><span class="quand">À partir du 7 avril</span></div></li><li class="e verrou" id="etape-valise"><div class="rond"><span class="i-cadenas"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="i-coche"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="i-soleil"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg></span></div><div class="dedans"><h3 id="titre-valise">Votre valise</h3><p id="texte-valise">La liste à cocher à deux, avec la météo du week-end.</p><span class="quand">À partir du 23 avril</span></div></li><li class="e verrou" id="etape-break"><div class="rond"><span class="i-cadenas"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="i-coche"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="i-soleil"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg></span></div><div class="dedans"><h3 id="titre-break">Le break</h3><p id="texte-break">Vous arrivez. On s’occupe de vous.</p><span class="quand">7 mai</span></div></li></ol>
+<section id="suite-attente"><h2>En attendant</h2><p class="aide">Suivez les coulisses de la préparation.</p><div class="boutons"><a class="b" href="https://www.instagram.com/couples.break" rel="noopener noreferrer">Instagram</a><a class="b" href="https://www.tiktok.com/@couples.break" rel="noopener noreferrer">TikTok</a></div>
+<div class="pied"><p><b>Cette page est la vôtre.</b> Gardez-la : ses cadenas s’ouvrent à chaque étape.</p><p>Une question ? Écrivez-nous : <a href="mailto:couples.break@gmail.com">couples.break@gmail.com</a>.</p></div></section>
+<section id="suite-invitation" hidden><h2>Ce qui vous attend</h2><p class="aide">Dans votre poche, avant et pendant le séjour.</p><div class="attend">
+<div class="carte"><b>La conciergerie</b><span>Une question, un souhait, un besoin : la conciergerie traite votre demande.</span></div>
+<div class="carte"><b>Le programme</b><span>Chaque moment du week-end, à l’heure juste.</span></div>
+<div class="carte"><b>Les instants</b><span>Les photos du séjour, à garder.</span></div>
+<div class="carte"><b>Une attention</b><span>Préparer une surprise pour votre conjoint.</span></div></div>
+<div class="notif"><b>Activez les notifications</b> quand l’application vous le propose : c’est par elles que nous vous prévenons, sans jamais afficher le contenu de vos messages.</div>
+<div class="pied"><p><b>Cette invitation est personnelle.</b> Elle ne sert qu’une fois, sur un seul téléphone, et <span id="extinction">s’éteint trente jours après son envoi</span>. Ne la transférez pas.</p><p>Un souci pour entrer ? Répondez simplement à notre e-mail : nous vous en renvoyons une.</p></div></section>
+<noscript><div class="pied"><p>Cette page a besoin de JavaScript pour afficher votre invitation. Si rien ne s’affiche, répondez à notre e-mail.</p></div></noscript>
+</main></div>
+<script>(function () {
+  'use strict';
+  var EDITION = {"ouverture":"2027-02-14","etapes":[{"cle":"place","le":null},{"cle":"application","le":"2027-02-14"},{"cle":"connaissance","le":"2027-02-14"},{"cle":"temps-forts","le":"2027-03-14"},{"cle":"voyage","le":"2027-04-07"},{"cle":"valise","le":"2027-04-23"},{"cle":"break","le":"2027-05-07"}]};
+  var SCHEMA = "couplesbreak://invitation?jeton=";
+  var MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+  var params;
+  try { params = new URLSearchParams(location.hash.replace(/^#/, '')); } catch (e) { params = new URLSearchParams(''); }
+  function prenom(v) {
+    v = (v || '').trim().slice(0, 30);
+    return /^[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F' \u2019-]*$/.test(v) ? v : '';
+  }
+  function jour(v) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || '');
+    if (!m) return null;
+    var d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    return isNaN(d.getTime()) ? null : d;
+  }
+  var a = prenom(params.get('a'));
+  var b = prenom(params.get('b'));
+  var jeton = /^CB-I-[0-9a-f]{36}$/.test(params.get('i') || '') ? params.get('i') : '';
+  var extinction = jour(params.get('e'));
+  var aujourdhui = new Date();
+  aujourdhui.setHours(0, 0, 0, 0);
+  var ouverture = jour(EDITION.ouverture);
+  var ouverte = jeton !== '' || aujourdhui >= ouverture;
+  // L'adresse nue, sans prénom ni invitation : la page publique des inscriptions.
+  if (a === '' && jeton === '') { location.replace('inscription.html'); return; }
+  function $(id) { return document.getElementById(id); }
+  function texte(id, valeur) { var n = $(id); if (n) n.textContent = valeur; }
+  function montrer(id, oui) { var n = $(id); if (n) n.hidden = !oui; }
+
+  // Les prénoms : du texte, jamais du balisage.
+  var titre = $('prenoms');
+  if (titre && a) {
+    titre.textContent = '';
+    var un = document.createElement('em');
+    un.textContent = a;
+    titre.appendChild(un);
+    if (b) {
+      titre.appendChild(document.createTextNode(' & '));
+      var deux = document.createElement('em');
+      deux.textContent = b;
+      titre.appendChild(deux);
+    }
+    titre.appendChild(document.createTextNode(','));
+    document.title = (b ? a + ' & ' + b : a) + ' · Couples Break';
+  }
+
+  // L'état de la page : à l'acompte, ou à l'ouverture.
+  document.body.className = jeton ? 'etat-invitation' : 'etat-attente';
+  texte('sur', jeton ? 'Votre invitation' : 'Votre place est réservée');
+  texte('place', jeton ? 'c\u2019est le moment d\u2019entrer.' : 'votre escapade vous attend.');
+  montrer('mot-attente', !jeton);
+  montrer('mot-invitation', !!jeton);
+  montrer('rebours', !jeton && !ouverte);
+  montrer('deja-ouverte', !jeton && ouverte);
+  montrer('suite-attente', !jeton);
+  montrer('suite-invitation', !!jeton);
+  montrer('entrer-bloc', !!jeton);
+  if (jeton) {
+    var entrer = $('entrer');
+    if (entrer) entrer.setAttribute('href', SCHEMA + jeton);
+    texte('texte-application', 'Installez-la, puis entrez d\u2019un geste, sans code à recopier. Chacun de vous deux reçoit sa propre invitation.');
+    texte('extinction', extinction
+      ? 's\u2019éteint le ' + extinction.getDate() + (extinction.getDate() === 1 ? 'er' : '') + ' ' + MOIS[extinction.getMonth()] + ' ' + extinction.getFullYear()
+      : 's\u2019éteint trente jours après son envoi');
+  }
+  if (!ouverte) {
+    var restent = Math.max(0, Math.round((ouverture - aujourdhui) / 86400000));
+    texte('rebours-n', String(restent));
+    texte('rebours-mot', restent > 1 ? 'jours' : 'jour');
+  }
+
+  // Le chemin : chaque cadenas s'ouvre à sa date.
+  var faites = 0;
+  var prochaine = null;
+  EDITION.etapes.forEach(function (e, rang) {
+    var n = $('etape-' + e.cle);
+    if (!n) return;
+    var le = e.le ? jour(e.le) : null;
+    var atteinte = rang === 0 || (e.cle === 'application' && jeton !== '') || (le !== null && aujourdhui >= le);
+    var dernier = rang === EDITION.etapes.length - 1;
+    var classe = rang === 0 ? 'fait' : atteinte ? 'ouvre' : dernier ? 'jour' : 'verrou';
+    n.className = 'e ' + classe;
+    var quand = n.querySelector('.quand');
+    if (quand && atteinte && rang > 0) quand.textContent = 'Ouvert';
+    if (atteinte) faites += 1; else if (!prochaine) prochaine = n;
+  });
+  texte('faites', faites + (faites > 1 ? ' étapes' : ' étape'));
+  var barre = $('jauge');
+  if (barre) barre.style.width = Math.round((faites / EDITION.etapes.length) * 100) + '%';
+  if (prochaine) {
+    var q = prochaine.querySelector('.quand');
+    texte('prochaine', 'Prochaine : ' + (q ? q.textContent.replace(/^(À partir du|Dès le) /, '') : ''));
+  } else {
+    texte('prochaine', 'Bon séjour');
+  }
+})();</script>
+</body>
+</html>
