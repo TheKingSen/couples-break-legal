@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-BgEIY65/elUEMsWdWBiuRFO+OPyQNtbraDwZISz3+9Q='; style-src 'sha256-a9iESgCfcTAMoUZeGOs1N291CEwkzBNEugMv1vBxDLc='; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SEenHxrFe1tnhq5XxOCDcMrhKF2fqj11zzXGUxNpD3Q='; style-src 'sha256-+greMXloWydWNxwKrkc1SQq1RaYTg906I77897CjSR4='; img-src 'self'; font-src 'self'; connect-src https://ttkjtmxlcfvpiyqmmnsh.supabase.co; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#141B38">
@@ -75,6 +75,21 @@ h2{font-family:Cormorant,Georgia,serif;font-weight:500;font-size:26px;margin:40p
 .notif b{color:var(--or);font-weight:500}
 .pied{margin-top:34px;padding-top:20px;border-top:1px solid rgba(44,60,85,.7);color:var(--faint);font-size:13.5px}
 .pied b{color:var(--dim);font-weight:500}
+.lettres{margin-top:6px}
+.lettre{position:relative;margin:14px 0 0;padding:22px 22px 18px;border-radius:24px;background:linear-gradient(165deg,rgba(255,248,238,.075),rgba(17,27,46,.78) 46%);border:1px solid rgba(240,192,120,.26);box-shadow:inset 0 1px 0 rgba(255,246,232,.12)}
+.lettre:after{content:"";position:absolute;left:22%;right:22%;bottom:0;height:1px;background:linear-gradient(90deg,rgba(240,192,120,0),rgba(240,192,120,.7),rgba(240,192,120,0))}
+.lettre.nouvelle{border-color:rgba(240,192,120,.6);box-shadow:inset 0 1px 0 rgba(255,246,232,.18),0 14px 40px rgba(246,178,94,.14)}
+.lettre .le{display:inline-block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.lettre .neuve{display:none;margin-left:8px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--or)}
+.lettre.nouvelle .neuve{display:inline}
+.lettre h3{font-family:Cormorant,Georgia,serif;font-weight:300;font-size:31px;line-height:1.1;margin:8px 0 12px;color:var(--cream)}
+.lettre p{margin:0 0 12px;color:var(--dim)}
+.lettre ul{margin:-4px 0 12px;padding-left:20px;color:var(--dim)}
+.lettre li{margin:0 0 4px}
+.lettre .signe{font-family:Cormorant,Georgia,serif;font-style:italic;font-weight:300;font-size:22px;color:var(--cream);margin:14px 0 0}
+.lettre .rebours{margin-top:4px;padding:14px}
+.lettre .rebours .n{font-size:46px}
+.conservation{margin-top:16px;color:var(--faint);font-size:13.5px}
 @media (prefers-reduced-motion:no-preference){.disque{animation:lever 2.4s ease-out both}@keyframes lever{from{transform:translateY(46px);opacity:.6}to{transform:none;opacity:1}}}</style>
 </head>
 <body class="etat-attente">
@@ -88,6 +103,7 @@ h2{font-family:Cormorant,Georgia,serif;font-weight:500;font-size:26px;margin:40p
 <main class="corps">
 <p class="accroche">Trois jours pour <em>couper</em>.<br>Rien que <em>vous deux</em>.</p>
 <div class="rdv"><span class="puce">4<sup>e</sup> édition</span><span class="puce">7 – 9 mai 2027</span><span class="puce">T’Aim Hôtel</span></div>
+<section id="correspondance" hidden><h2>Vos lettres</h2><p class="aide" id="prochaine-lettre">Chaque lettre s’ouvre à sa date.</p><div class="lettres" id="lettres"><article class="lettre" id="lettre-place" hidden><span class="le">À votre accord</span><span class="neuve">Nouvelle lettre</span><h3></h3><div class="texte"></div><div class="rebours"><div class="n" id="avant-break">·</div><div class="t"><span id="avant-break-mot">jours</span> avant votre break,<br>vendredi 7 mai</div></div><div class="boutons"><a class="b" href="invitation/couples-break-2027.ics">Ajouter à votre agenda</a></div><p class="signe">Staff Couples Break</p></article><article class="lettre" id="lettre-noel" hidden><span class="le">Le 24 décembre</span><span class="neuve">Nouvelle lettre</span><h3></h3><div class="texte"></div><p class="signe">Staff Couples Break</p></article><article class="lettre" id="lettre-voeux" hidden><span class="le">Le 1er janvier</span><span class="neuve">Nouvelle lettre</span><h3></h3><div class="texte"></div><p class="signe">Staff Couples Break</p></article><article class="lettre" id="lettre-acompte" hidden><span class="le">Le 15 janvier</span><span class="neuve">Nouvelle lettre</span><h3></h3><div class="texte"></div><p class="signe">Staff Couples Break</p></article><article class="lettre" id="lettre-acompte-confirme" hidden><span class="le">Le 15 janvier</span><span class="neuve">Nouvelle lettre</span><h3></h3><div class="texte"></div><p class="signe">Staff Couples Break</p></article><article class="lettre" id="lettre-lieu" hidden><span class="le">Le 28 janvier</span><span class="neuve">Nouvelle lettre</span><h3></h3><div class="texte"></div><p class="signe">Staff Couples Break</p></article><article class="lettre" id="lettre-ouverture" hidden><span class="le">Le 14 février</span><span class="neuve">Nouvelle lettre</span><h3></h3><div class="texte"></div><p class="signe">Staff Couples Break</p></article></div><p class="conservation" id="conservation" hidden>Pour vous écrire, nous ne gardons que vos deux prénoms, la date de votre accord et celle de nos envois. Si votre place n’est pas confirmée, nous les effaçons au plus tard trente jours après la date limite de l’acompte. Cette page ne mesure rien : nous ne savons ni si ni quand vous l’ouvrez. Pour afficher vos lettres, elle demande seulement leur texte, le même pour tous les couples, sans rien transmettre de vous.</p></section>
 <div class="mot" id="mot-attente"><p>Vous avez fait le premier pas : vous offrir du temps à deux. Nous nous occupons du reste.</p><p>Posez le quotidien, gardez seulement l’envie. Le 14 février, nous vous ouvrons les portes de l’application : tout s’y préparera, à votre rythme.</p><p class="signe">Le Staff Couples Break</p></div>
 <div class="mot" id="mot-preinscrit" hidden><p>Vous avez dit oui à trois jours rien que pour vous deux : nous avons bien noté votre envie de venir.</p><p>La prochaine étape arrive à la mi-janvier : l’acompte, à verser directement à l’hôtel. Nous vous écrirons le moment venu, avec la marche à suivre.</p><p class="signe">Le Staff Couples Break</p></div>
 <div class="mot" id="mot-invitation" hidden><p>Joyeuse Saint-Valentin. Voici le premier cadeau : votre application, déjà à votre nom.</p><p>Deux minutes pour entrer, puis laissez-vous guider. Tout ce qui prépare votre break s’y trouve.</p><p class="signe">Le Staff Couples Break</p></div>
@@ -115,6 +131,11 @@ h2{font-family:Cormorant,Georgia,serif;font-weight:500;font-size:26px;margin:40p
   var SCHEMA = "couplesbreak://invitation?jeton=";
   var PREINSCRIT = {"sur":"Votre pré-inscription est notée","place":"votre escapade se dessine.","etapeTitre":"L’acompte","etapeTexte":"À verser directement à l’hôtel. Nous vous écrivons le moment venu.","etapeQuand":"À partir de la mi-janvier","compte":"Pré-inscription notée","prochaine":"Prochaine : mi-janvier"};
   var MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+  var LETTRES = [{"id":"place","le":null,"pour":"tous"},{"id":"noel","le":"2026-12-24","pour":"tous"},{"id":"voeux","le":"2027-01-01","pour":"tous"},{"id":"acompte","le":"2027-01-15","pour":"pressenti"},{"id":"acompte-confirme","le":"2027-01-15","pour":"confirme"},{"id":"lieu","le":"2027-01-28","pour":"tous"},{"id":"ouverture","le":"2027-02-14","pour":"confirme"}];
+  var TEXTES = {"place":{"titre":"Votre place vous attend","paragraphes":["Votre accord est bien reçu, et nous en sommes heureux : une place vous attend à la {édition} de Couples Break, {dates} {année}, au {lieu}.","D’ici là, nous vous écrirons de temps en temps. Chaque lettre s’ouvre à sa date, sur cette page : gardez-en précieusement le lien, il est le vôtre.","Vous n’avez rien à faire pour l’instant, sinon réserver ces trois jours dans votre agenda. Le compte à rebours a commencé."]},"noel":{"titre":"Joyeux Noël","paragraphes":["En cette veille de Noël, toute l’équipe pense à vous deux.","Que ces jours de fête vous offrent du temps ensemble, de la douceur, et la joie simple d’être réunis. Que la paix de Noël habite votre foyer.","Nous vous retrouvons au Nouvel An, avec un premier avant-goût de votre week-end."]},"voeux":{"titre":"Nos vœux pour {année}","paragraphes":["Très belle année à vous deux ! Que {année} vous garde proches l’un de l’autre, et vous offre de beaux moments à deux.","Elle commence pour vous par une promesse : trois jours rien qu’à vous, {dates}. Sans tout dévoiler, voici ce qui vous attend :","· du temps pour vous parler, vous reposer et vous redécouvrir ;","· des activités en couple et des moments dédiés ;","· des temps forts partagés : une conférence, des prières, des moments d’échange avec les autres couples ;","· une table raffinée, au restaurant de l’hôtel.","Le reste, nous vous laissons le découvrir."]},"acompte":{"titre":"Confirmer votre place","paragraphes":["Le moment est venu de confirmer votre place.","L’acompte se verse directement auprès du {lieu}. Ses modalités — le montant, la façon de régler, la date limite — vous sont données dans notre message, avec cette lettre.","Une fois l’acompte versé, répondez simplement à notre message : nous confirmons votre place, et vos prochaines lettres vous attendront ici.","Si vos projets changent, répondez-nous tout simplement : nous libérerons votre place pour un autre couple."]},"acompte-confirme":{"titre":"Votre place est confirmée","paragraphes":["Votre acompte est bien reçu : votre place est confirmée. Merci de votre confiance.","Vous n’avez plus rien à faire avant le {ouverture} : ce jour-là, l’application Couples Break vous ouvrira ses portes."]},"lieu":{"titre":"Le lieu : {lieu}","paragraphes":["Cette année, nous vous accueillons au {lieu}, à Margny-lès-Compiègne : un hôtel quatre étoiles, avec spa, au bord de l’Oise.","Votre chambre vous attend dès le {début}, à partir de 15h00. Le dimanche, vous la quitterez à midi, après un dernier petit-déjeuner pris sans vous presser.","Entre deux temps forts, le spa vous attend : un moment pour souffler, vous détendre, prendre soin l’un de l’autre. Pensez à glisser vos maillots dans la valise.","L’adresse précise et l’accès vous seront donnés dans l’application."]},"ouverture":{"titre":"L’application vous ouvre ses portes","paragraphes":["{saint-valentin}Aujourd’hui, l’application Couples Break vous ouvre ses portes.","Chacun de vous deux reçoit sa propre invitation, personnelle et à usage unique : elle ouvre cette page, avec un bouton pour entrer. Deux minutes suffisent, puis laissez-vous guider.","C’est là que tout se prépare désormais, à votre rythme, jusqu’au {début}."]}};
+  var VARIABLES = {"édition":"4e édition","dates":"du vendredi 7 au dimanche 9 mai","année":"2027","début":"vendredi 7 mai","ouverture":"dimanche 14 février","lieu":"T’Aim Hôtel & Spa","saint-valentin":"Joyeuse Saint-Valentin ! "};
+  var LECTURE = {"url":"https://ttkjtmxlcfvpiyqmmnsh.supabase.co/rest/v1/rpc/lettres_de_la_page","cle":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR0a2p0bXhsY2Z2cGl5cW1tbnNoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTEyMjIzNDEsImV4cCI6MjEwNjc5ODM0MX0.gr5IDQMnIZgHSeb9gSLplEhXuyFBmFKZNfIeyg6tUHw"};
+  var BREAK = "2027-05-07";
   var params;
   try { params = new URLSearchParams(location.hash.replace(/^#/, '')); } catch (e) { params = new URLSearchParams(''); }
   function prenom(v) {
@@ -222,6 +243,119 @@ h2{font-family:Cormorant,Georgia,serif;font-weight:500;font-size:26px;margin:40p
   } else {
     texte('prochaine', 'Bon séjour');
   }
+
+  // Le texte d'une lettre : ses jetons remplis, posé par textContent — du
+  // texte, jamais du balisage. Un emplacement ⟦…⟧ ou un jeton inconnu : la
+  // lettre ne se montre pas.
+  var JETONS_DE_LA_PAGE = {};
+  Object.keys(VARIABLES).forEach(function (k) { JETONS_DE_LA_PAGE[k] = VARIABLES[k]; });
+  JETONS_DE_LA_PAGE['prénoms'] = b ? a + ' et ' + b : a;
+  function remplir(t) {
+    return t.replace(/\{([^{}]+)\}/g, function (tout, nom) {
+      return Object.prototype.hasOwnProperty.call(JETONS_DE_LA_PAGE, nom) ? JETONS_DE_LA_PAGE[nom] : tout;
+    }).replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+  }
+  function ecrire(id) {
+    var n = $('lettre-' + id);
+    var t = TEXTES[id];
+    if (!n || !t) return false;
+    var titre = remplir(t.titre);
+    var ps = t.paragraphes.map(remplir);
+    if (/\u27e6|[{}]/.test([titre].concat(ps).join('\n'))) return false;
+    var h = n.querySelector('h3');
+    var corps = n.querySelector('.texte');
+    if (!h || !corps) return false;
+    h.textContent = titre;
+    while (corps.firstChild) corps.removeChild(corps.firstChild);
+    var liste = null;
+    ps.forEach(function (p) {
+      if (p.indexOf('\u00b7 ') === 0) {
+        if (!liste) { liste = document.createElement('ul'); corps.appendChild(liste); }
+        var li = document.createElement('li');
+        li.textContent = p.slice(2);
+        liste.appendChild(li);
+        return;
+      }
+      liste = null;
+      var e = document.createElement('p');
+      e.textContent = p;
+      corps.appendChild(e);
+    });
+    return true;
+  }
+  // Le texte en vigueur, réécrit par la Direction : une seule demande, la même
+  // pour tous, sans rien de ce couple (ni prénom, ni lien). Elle échoue : le
+  // texte embarqué reste.
+  function accepter(d) {
+    if (!Array.isArray(d)) return false;
+    var pris = 0;
+    d.forEach(function (x) {
+      if (!x || typeof x.titre !== 'string' || x.titre.length > 120 || !Array.isArray(x.paragraphes)) return;
+      if (x.paragraphes.length < 1 || x.paragraphes.length > 20) return;
+      if (!x.paragraphes.every(function (p) { return typeof p === 'string' && p.length <= 1500; })) return;
+      var id = x.variante === 'confirme' ? x.lettre + '-confirme' : x.variante === 'commune' ? x.lettre : '';
+      if (!Object.prototype.hasOwnProperty.call(TEXTES, id)) return;
+      TEXTES[id] = { titre: x.titre, paragraphes: x.paragraphes.slice() };
+      pris += 1;
+    });
+    return pris > 0;
+  }
+  function lireLeTexteEnVigueur() {
+    if (!LECTURE || typeof fetch !== 'function') return;
+    fetch(LECTURE.url, {
+      method: 'POST',
+      headers: { 'apikey': LECTURE.cle, 'Content-Type': 'application/json' },
+      body: '{}',
+      credentials: 'omit',
+      cache: 'no-store',
+      referrerPolicy: 'no-referrer'
+    }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (accepter(d)) afficherLesLettres(); })
+      .catch(function () {});
+  }
+
+  // La correspondance : chaque lettre se montre à partir de sa date, et pas
+  // avant l'accord du couple (« d »). Les cadres sont dans la page ; le script
+  // y pose le texte, les montre ou les cache, la plus récente d'abord.
+  var accord = jour(params.get('d'));
+  function afficherLesLettres() {
+    var auj = new Date();
+    auj.setHours(0, 0, 0, 0);
+    var boite = $('lettres');
+    if (!boite || jeton) { montrer('correspondance', false); return; }
+    var visibles = [];
+    var suivante = null;
+    LETTRES.forEach(function (l) {
+      var n = $('lettre-' + l.id);
+      if (!n) return;
+      var pour = l.pour === 'tous' || (l.pour === 'pressenti') === pre;
+      var le = l.le ? jour(l.le) : (accord || auj);
+      var apres = l.le === null || accord === null || le >= accord;
+      var ouverte = pour && apres && le <= auj && ecrire(l.id);
+      n.hidden = !ouverte;
+      n.className = 'lettre';
+      if (ouverte) visibles.push({ n: n, le: le });
+      else if (pour && apres && le > auj && (!suivante || le < suivante)) suivante = le;
+    });
+    visibles.sort(function (x, y) { return y.le - x.le; });
+    visibles.forEach(function (v) { boite.appendChild(v.n); });
+    if (visibles.length) visibles[0].n.className = 'lettre nouvelle';
+    montrer('correspondance', visibles.length > 0);
+    montrer('mot-preinscrit', pre && visibles.length === 0);
+    montrer('mot-attente', !pre && visibles.length === 0);
+    texte('prochaine-lettre', suivante
+      ? 'Prochaine lettre le ' + suivante.getDate() + (suivante.getDate() === 1 ? 'er' : '') + ' ' + MOIS[suivante.getMonth()] + '.'
+      : 'Toutes vos lettres sont arrivées.');
+    var leBreak = jour(BREAK);
+    var restent = leBreak ? Math.max(0, Math.round((leBreak - auj) / 86400000)) : 0;
+    texte('avant-break', String(restent));
+    texte('avant-break-mot', restent > 1 ? 'jours' : 'jour');
+    montrer('conservation', pre);
+  }
+  afficherLesLettres();
+  lireLeTexteEnVigueur();
+  // La page se met à jour d'elle-même : revenue au premier plan, elle relit la date.
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) afficherLesLettres(); });
 })();</script>
 </body>
 </html>
